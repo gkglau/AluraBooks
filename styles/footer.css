@@ -1,0 +1,47 @@
+hr {
+    margin: 0;
+}
+.baseboard {
+    background-color: var(--white);
+    padding: 1em;
+}
+.list-baseboard {
+    display: none;
+}
+
+@media screen and (min-width: 1024px) {
+.baseboard {
+    display: flex;
+    justify-content: space-around;
+}
+.list-baseboard {
+    display: block;
+}
+.list-baseboard__title {
+    font-size: 14px;
+    color: var(--footer-text-color);
+}
+.list-baseboard__item {
+    display: flex;
+    align-items: center;
+    margin: 0.6em 0;
+}
+.list-baseboard__link {
+    color: var(--footer-text-color);
+    text-decoration: none;
+    font-weight: 200;
+    margin-left: 0.6em;
+}
+.baseboard_text {
+    font-size: 24px;
+}
+}
+@media screen and (min-width: 1728px) {
+        .list-baseboard {
+            border-left: 1px solid var(--footer-text-color);
+            padding-left: 1em;
+        }
+        .baseboard {
+            padding: 3em 0;
+        }
+}
